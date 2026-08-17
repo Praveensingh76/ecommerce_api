@@ -1,0 +1,6 @@
+@desibhandar_new_version_api_HostAddress = http://localhost:5128
+
+GET {{desibhandar_new_version_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
